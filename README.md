@@ -8,11 +8,17 @@ The email contact is `greendtb23@gmail.com`. The app uses a paid-download model 
 
 Run `python3 -m http.server 5173 --bind 127.0.0.1` in this directory and open the localhost address. The site needs no package installation or build service. The preview server is for development only; it is not the production hosting route.
 
-## Planned production hosting
+## Production hosting
 
-Proposed repository: `Greendtb/neuriq-support`. Publish the root of the `main` branch using GitHub Pages. `.nojekyll` keeps this a plain static site. No custom domain or paid hosting is required for the proposed github.io address. The site remains hosted independently of any local preview process, subject to GitHub's hosting policies and the repository remaining available.
+Public repository: [Greendtb/neuriq-support](https://github.com/Greendtb/neuriq-support). GitHub Pages publishes the root of the `main` branch with HTTPS enforced. `.nojekyll` keeps this a plain static site. No custom domain or paid hosting is configured. The site remains hosted independently of the Mac or any local preview process, subject to GitHub's hosting policies and the repository remaining available.
 
-Publication has not been performed by preparing these files. Before enabling Pages, review the exact public copy and the email address. After GitHub reports the actual Pages URL, add matching canonical/Open Graph URLs, sitemap and robots metadata. Verify the deployed support/privacy routes and an unknown route from a public connection before using the URLs in App Store Connect.
+- [Overview](https://greendtb.github.io/neuriq-support/)
+- [App support](https://greendtb.github.io/neuriq-support/support/)
+- [Native privacy policy](https://greendtb.github.io/neuriq-support/privacy/)
+
+GitHub's initial deployment succeeded on December 5, 2026. Canonical/Open Graph metadata and sitemap entries use the Pages URL returned by GitHub. A project-path `robots.txt` is included; crawler policy is determined by the origin-root `/robots.txt`, which this project repository does not control. The sitemap exposes only the three public content pages.
+
+Before using future revisions in App Store Connect, check the deployed support/privacy routes and a missing route from a public connection. Publishing this website does not publish or approve the native app.
 
 Do not replace this site with the native app's repository or copy private app/account files into it.
 

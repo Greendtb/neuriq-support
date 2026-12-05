@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /neuriq-support/
+Sitemap: https://greendtb.github.io/neuriq-support/sitemap.xml
